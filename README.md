@@ -1,3 +1,5 @@
+
+
 # create-vinoflare
 
 🚀 A modern CLI tool for scaffolding full-stack TypeScript applications on Cloudflare Workers with Hono, React, and Vite.
@@ -5,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/npm/v/create-vinoflare.svg" alt="npm version" />
   <img src="https://img.shields.io/npm/dm/create-vinoflare.svg" alt="npm downloads" />
-  <img src="https://img.shields.io/github/license/yansircc/create-vinoflare.svg" alt="license" />
+  <img src="https://img.shields.io/github/license/yansircc/vinoflare.svg" alt="license" />
 </p>
 
 ## 🌟 Features
